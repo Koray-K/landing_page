@@ -1,73 +1,141 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>Classic Tractors</title>
-        <meta charset="UTF-8">
-        <link rel="stylesheet" href="style.css">
-    </head>
-
-    <body>
-        <div class="main-container">
-            <div class="container">
-                <div class="header">
-                    <div class="logo">Header Logo</div>
-                    <ul>
-                        <li>About</li>
-                        <li>Product</li>
-                        <li>Contact Us</li>
-                    </ul>
-                </div>
-                <div class="first-section">
-                    <div class="firstInfo">
-                        <h1>Classic Tractors Are Awesome!</h1>
-                        <p class="hero-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Illo, ipsum!</p>
-                        <br>
-                        <button class="sign-up">Sign Up</button>
-                    </div>
-                    <div class="header-image">
-                        <img src="assets/tractor-old.jpeg" alt="header içerisindeki image">
-                    </div>
-                </div>
-            </div>
-            <div class="container-2">
-                <div class="info"><h2>Some Random İnformation</h2></div>
-                <div class="littleimage">
-                    <div class="image">
-                        <img src="assets/tractor-old.jpeg" alt="Resim1">
-                        <p>this is some subtext under an illustration or image</p>
-                    </div>
-                    <div class="image">
-                        <img src="assets/tractor-old.jpeg" alt="Resim2">
-                        <p>this is some subtext under an illustration or image</p>
-                    </div>
-                    <div class="image">
-                        <img src="assets/tractor-old.jpeg" alt="Resim3">
-                        <p>this is some subtext under an illustration or image</p>
-                    </div>
-                    <div class="image">
-                        <img src="assets/tractor-old.jpeg" alt="Resim4">
-                        <p>this is some subtext under an illustration or image</p>
-                    </div>
-                </div>
-            </div>
-            <div class="container-3">
-                <div class="quote">
-                    <blockquote>When tillage begins, other arts follow. The farmers, therefore, are the founders of human civilization </blockquote>
-                    <br><br>
-                    <figcaption>Daniel Webster</figcaption>
-                </div>
-                <div class="last-section">
-                    <div class="card">
-                        <div class="card-first">
-                            <div class="h3"><h3>Call to action! It's time ! </h3></div>
-                            <div class="parag"><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim iste sequi quo nihil culpa sed.</p></div>
-                        </div>
-                        <button id="last-button" class="sign-up">Sign Up</button>
-                    </div>
-                </div>
-            </div>
-            <footer class="footer">Copyright © The Odin Project 2022</footer>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atölye Günlüğü — Ahşap, El Emeği ve Karakter</title>
+    <meta name="description" content="Koray'ın kişisel atölye günlüğü: ahşap işçiliği, el emeği ve karakter üzerine yazılar.">
+    <!-- Fontlar Google Fonts'tan; kaldırırsanız sistem fontlarına düşer -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ====================== Üst gezinme ====================== -->
+    <nav class="site-nav">
+        <div class="wrap">
+            <a class="brand" href="index.html"><span class="mark">/</span>Atölye Günlüğü</a>
+            <ul class="nav-links">
+                <li><a class="active" href="index.html">Ana Sayfa</a></li>
+                <li><a href="blog.html">Yazılar</a></li>
+                <li><a href="about.html">Hakkımda</a></li>
+            </ul>
         </div>
+    </nav>
 
-    </body>
+    <!-- ====================== Hero ====================== -->
+    <header class="hero">
+        <div class="wrap">
+            <div>
+                <p class="hero-kicker">Ahşap · El Emeği · Karakter</p>
+                <h1>Talaş, Ter ve Sabır</h1>
+                <p>Bir parça keresteyle bir akşam geçirmenin, ekranların öğretemeyeceği
+                   şeyleri öğrettiğine inanıyorum. Burası benim atölye günlüğüm:
+                   yaptığım işler, öğrendiğim dersler ve elini taşın altına koymanın erdemi.</p>
+                <a class="btn" href="blog.html">Yazıları Oku</a>
+                <a class="btn btn-ghost" href="about.html" style="margin-left:10px;">Hakkımda</a>
+            </div>
+            <!-- TODO: tractor-old.jpeg yerine kendi atölye fotoğrafını koy -->
+            <div class="hero-img">
+                <img src="assets/tractor-old.jpeg" alt="Atölyeden bir kare">
+            </div>
+        </div>
+    </header>
+
+    <!-- ====================== Son yazılar ====================== -->
+    <main>
+    <section class="section">
+        <div class="wrap">
+            <div class="section-head">
+                <h2>Son Yazılar</h2>
+                <a class="more" href="blog.html">Tümünü gör →</a>
+            </div>
+
+            <div class="post-grid">
+                <!-- Kart 1 -->
+                <article class="post-card">
+                    <a class="thumb" href="post-tezgah.html">
+                        <img src="assets/tractor-old.jpeg" alt="Çalışma tezgahı">
+                    </a>
+                    <div class="body">
+                        <div class="post-meta">
+                            <span class="category-tag">Ahşap İşçiliği</span>
+                            <span class="post-date">12 Mayıs 2026</span>
+                        </div>
+                        <h3><a href="post-tezgah.html">İlk Çalışma Tezgahını Kurmak</a></h3>
+                        <p>Sağlam bir tezgah olmadan hiçbir iş düzgün ilerlemez. İlk
+                           tezgahımı kurarken yaptığım hatalar ve öğrendiklerim.</p>
+                        <a class="read" href="post-tezgah.html">Devamını oku →</a>
+                    </div>
+                </article>
+
+                <!-- Kart 2 -->
+                <article class="post-card">
+                    <a class="thumb" href="post-el-emegi.html">
+                        <img src="assets/tractor-old.jpeg" alt="El emeği">
+                    </a>
+                    <div class="body">
+                        <div class="post-meta">
+                            <span class="category-tag">Karakter</span>
+                            <span class="post-date">28 Nisan 2026</span>
+                        </div>
+                        <h3><a href="post-el-emegi.html">El Emeğinin Erdemi</a></h3>
+                        <p>Bir şeyi kendi ellerinle yapmak insanı neden değiştirir?
+                           Sabır, sorumluluk ve eserine sahip çıkmak üzerine.</p>
+                        <a class="read" href="post-el-emegi.html">Devamını oku →</a>
+                    </div>
+                </article>
+
+                <!-- Kart 3 -->
+                <article class="post-card">
+                    <a class="thumb" href="post-keski-bileme.html">
+                        <img src="assets/tractor-old.jpeg" alt="Keski bileme">
+                    </a>
+                    <div class="body">
+                        <div class="post-meta">
+                            <span class="category-tag">Atölye Notları</span>
+                            <span class="post-date">9 Nisan 2026</span>
+                        </div>
+                        <h3><a href="post-keski-bileme.html">Keskini Doğru Bilemek</a></h3>
+                        <p>Kör bir keski hem tehlikeli hem de işkencedir. Jilet gibi
+                           bir ağız için adım adım bileme rehberi.</p>
+                        <a class="read" href="post-keski-bileme.html">Devamını oku →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================== Hakkımda şeridi ====================== -->
+    <section class="about-strip">
+        <div class="wrap">
+            <!-- TODO: kendi portre fotoğrafınla değiştir -->
+            <div class="portrait">
+                <img src="assets/tractor-old.jpeg" alt="Koray">
+            </div>
+            <div>
+                <h2>Merhaba, ben Koray</h2>
+                <p>Gündüzleri ekran başında çalışıp, akşamları talaş kokan bir atölyede
+                   kafamı dağıtan biriyim. Bu blogda hem yaptığım ahşap işlerini hem de
+                   el emeğinin bana öğrettiklerini paylaşıyorum.</p>
+                <a class="btn btn-ghost" href="about.html">Hikâyenin devamı →</a>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- ====================== Footer ====================== -->
+    <footer class="site-footer">
+        <div class="wrap">
+            <a class="brand" href="index.html"><span class="mark">/</span>Atölye Günlüğü</a>
+            <p>© 2026 Koray — Talaş, ter ve sabırla yapıldı.</p>
+            <ul class="socials">
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">YouTube</a></li>
+                <li><a href="mailto:kurucankoray@gmail.com">E-posta</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
 </html>
